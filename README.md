@@ -2,7 +2,7 @@
 
 ### hey, I'm Pranav 
 
-Second year BTech student in **AI & Data Science** at IIIT Bangalore.  
+Third year BTech student in **AI & Data Science** at IIIT Bangalore.  
 
 Mostly interested in how machines learn things — and occasionally why they learn the wrong things.
 
