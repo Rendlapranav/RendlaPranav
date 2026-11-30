@@ -19,7 +19,7 @@ Mostly interested in how machines learn things — and occasionally why they lea
 
 ### currently
 
-I'm in my second year of BTech AI & Data Science at IIIT Bangalore, learning everything from ML fundamentals to data pipelines along the way. Right now I'm digging into how AI actually works under the hood — past the buzzwords and into the real mechanics. Always open to collaborations, interesting projects, and good conversations.
+I'm in my third year of BTech AI & Data Science at IIIT Bangalore, learning everything from ML fundamentals to data pipelines along the way. Right now I'm digging into how AI actually works under the hood — past the buzzwords and into the real mechanics. Always open to collaborations, interesting projects, and good conversations.
 
 ---
 
